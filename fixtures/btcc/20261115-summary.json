@@ -1,0 +1,22 @@
+{
+  "fetchedAt": "2026-12-15T02:02:14.48393079Z",
+  "source": "https://www.btcc.com/social-api/contract/reserve/reserveInfo?reportDate=2026-11-15",
+  "sourceUrls": [
+    "https://www.btcc.com/social-api/contract/reserve/reserveInfo",
+    "https://www.btcc.com/en-US/proof-of-reserves"
+  ],
+  "reportDate": "2026-11-15",
+  "snapshotId": "20261115",
+  "info": {
+    "createDate": "2026-11-15",
+    "rootHash": "66189aa109825996",
+    "rate": {
+      "BTC": "133%",
+      "XRP": "170%",
+      "ETH": "165%",
+      "USDT": "147%",
+      "USDC": "158%",
+      "ADA": "117%"
+    }
+  }
+}
