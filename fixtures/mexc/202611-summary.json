@@ -1,0 +1,19 @@
+{
+  "fetchedAt": "2026-12-15T02:00:00Z",
+  "source": "press-release-scrape",
+  "info": {
+    "audit_id": "202611",
+    "audit_time": "2026-11-15 00:00:00",
+    "totalReserveRate": 122,
+    "sourceUrl": "https://blog.mexc.com/mexcs-hacken-audited-november-2026-proof-of-reserves-shows-reserve-ratios-above-100-across-major-assets/",
+    "note": "Ratios from MEXC November 2026 PoR press release (Hacken), published 2026-11-19. Absolute reserve/liability amounts not published in the article. No public merkle root."
+  },
+  "coinList": {
+    "list": [
+      {"coin": "BTC", "reserveRate": 318},
+      {"coin": "USDT", "reserveRate": 122},
+      {"coin": "ETH", "reserveRate": 112},
+      {"coin": "USDC", "reserveRate": 110}
+    ]
+  }
+}
