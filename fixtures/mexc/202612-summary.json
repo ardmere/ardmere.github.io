@@ -1,0 +1,19 @@
+{
+  "fetchedAt": "2026-12-16T14:05:00Z",
+  "source": "press-release-scrape",
+  "info": {
+    "audit_id": "202612",
+    "audit_time": "2026-12-16 00:00:00",
+    "totalReserveRate": 130,
+    "sourceUrl": "https://blog.mexc.com/press-release/mexc-releases-december-2026-proof-of-reserves/",
+    "note": "Ratios from MEXC December 2026 PoR press release (Hacken), published 2026-12-16. Absolute reserve/liability amounts not published in the article. No public merkle root."
+  },
+  "coinList": {
+    "list": [
+      {"coin": "BTC", "reserveRate": 411},
+      {"coin": "USDT", "reserveRate": 130},
+      {"coin": "ETH", "reserveRate": 111},
+      {"coin": "USDC", "reserveRate": 134}
+    ]
+  }
+}

@@ -2,7 +2,7 @@
 
 > Methodology: [PoR Stage Framework](../por-transparency-framework.md)  
 > Policy standard: [Effective PoR Standard](../effective-por-standard.md)  
-> **All 62 public reports:** [Snapshot history](./snapshot-history.md)
+> **All 64 public reports:** [Snapshot history](./snapshot-history.md)
 
 ## Summary (latest snapshot per exchange)
 
@@ -14,7 +14,7 @@
 | Bybit | `2026102706` | `Stage 0` | `Gen 1 / E1` | `false` | `low` | `2026-10-27T06:00:00Z` | [bybit-exchange/merkle-proof](https://github.com/bybit-exchange/merkle-proof) | [report](./bybit/2026102706-transparency-report.md) |
 | Bitget | `20261021` | `Stage 0` | `Gen 1 / E1` | `false` | `low` | `2026-10-21T04:00:00Z` | [BitgetLimited/proof-of-reserves](https://github.com/BitgetLimited/proof-of-reserves) | [report](./bitget/20261021-transparency-report.md) |
 | HTX | `20261101` | `Stage 0` | `Gen 1 / E1` | `false` | `low` | `2026-11-01T00:00:00Z` | [huobiapi/Tool-Go-MerkleVerify](https://github.com/huobiapi/Tool-Go-MerkleVerify) | [report](./htx/20261101-transparency-report.md) |
-| MEXC | `202611` | `Stage 0` | `Gen 1 / E1` | `false` | `low` | `2026-11-15T00:00:00Z` | [mexcmerkle/mexc-merkle-proof-of-reserves](https://github.com/mexcmerkle/mexc-merkle-proof-of-reserves) | [report](./mexc/202611-transparency-report.md) |
+| MEXC | `202612` | `Stage 0` | `Gen 1 / E1` | `false` | `low` | `2026-12-16T00:00:00Z` | [mexcmerkle/mexc-merkle-proof-of-reserves](https://github.com/mexcmerkle/mexc-merkle-proof-of-reserves) | [report](./mexc/202612-transparency-report.md) |
 | KuCoin | `20261031` | `Stage 0` | `Gen 1 / E1` | `false` | `low` | `2026-10-31T15:59:59Z` | — | [report](./kucoin/20261031-transparency-report.md) |
 | BingX | `20261015` | `Stage 0` | `Gen 1 / E1` | `false` | `low` | `2026-10-15T00:00:00Z` | [BingX-API/BingX-proof-of-reserves](https://github.com/BingX-API/BingX-proof-of-reserves) | [report](./bingx/20261015-transparency-report.md) |
 | Poloniex | `20261001` | `Stage 0` | `Gen 1 / E1` | `false` | `low` | `2026-10-01T00:00:00Z` | [poloniex/tools-nodejs-address-verify](https://github.com/poloniex/tools-nodejs-address-verify) | [report](./poloniex/20261001-transparency-report.md) |
@@ -24,7 +24,7 @@
 | WOO X | `20261115` | `Stage 0` | `Gen 1 / E1` | `false` | `low` | `2026-11-15T00:00:00Z` | [woo-x/merkle-tree](https://github.com/woo-x/merkle-tree) | [report](./woox/20261115-transparency-report.md) |
 | Toobit | `20261001` | `Stage 0` | `Gen 1 / E1` | `false` | `low` | `2026-10-01T00:00:00Z` | [toobit-docs/por-verifier](https://github.com/toobit-docs/por-verifier) | [report](./toobit/20261001-transparency-report.md) |
 | Phemex | `20261101` | `Stage 0` | `Gen 1 / E1` | `false` | `low` | `2026-11-01T00:00:00Z` | — | [report](./phemex/20261101-transparency-report.md) |
-| BTCC | `20261115` | `Stage 0` | `Gen 1 / E1` | `false` | `low` | `2026-11-15T00:00:00Z` | — | [report](./btcc/20261115-transparency-report.md) |
+| BTCC | `20261215` | `Stage 0` | `Gen 1 / E1` | `false` | `low` | `2026-12-15T00:00:00Z` | — | [report](./btcc/20261215-transparency-report.md) |
 | Kraken | `20260930` | `Stage 0` | `Gen 1 / E1` | `false` | `low` | `2026-09-30T00:00:00Z` | [https://widget.pro.ledgerlens.io/api/kraken-platform-spot-futures](https://widget.pro.ledgerlens.io/api/kraken-platform-spot-futures) | [report](./kraken/20260930-transparency-report.md) |
 | CoinW | `202609` | `Stage 0` | `Gen 1 / E1` | `false` | `low` | `2026-09-01T00:00:00Z` | [connectCoinw/proof-of-reserves](https://github.com/connectCoinw/proof-of-reserves) | [report](./coinw/202609-transparency-report.md) |
 
@@ -36,7 +36,7 @@
 - **Bybit (`Stage 0`)** — Latest `2026102706` (Oct 2026): bybit snapshot 2026102706 remains Stage 0 in the ardmere public evaluation set. [Full report](./bybit/2026102706-transparency-report.md) · [history](./snapshot-history.md#all-public-reports)
 - **Bitget (`Stage 0`)** — Latest `20261021` (Oct 2026): bitget snapshot 20261021 remains Stage 0 in the ardmere public evaluation set. [Full report](./bitget/20261021-transparency-report.md) · [history](./snapshot-history.md#all-public-reports)
 - **HTX (`Stage 0`)** — Latest `20261101` (Nov 2026): htx snapshot 20261101 remains Stage 0 in the ardmere public evaluation set. [Full report](./htx/20261101-transparency-report.md) · [history](./snapshot-history.md#all-public-reports)
-- **MEXC (`Stage 0`)** — Latest `202611` (Nov 2026): MEXC snapshot 202611 is a weak Stage 0 (press-release / import summary): self-reported ratios only; no public period merkle root in the archived package; user Merkle remains login-gated. [Full report](./mexc/202611-transparency-report.md) · [history](./snapshot-history.md#all-public-reports)
+- **MEXC (`Stage 0`)** — Latest `202612` (Dec 2026): MEXC snapshot 202612 is a weak Stage 0 (press-release / import summary): self-reported ratios only; no public period merkle root in the archived package; user Merkle remains login-gated. [Full report](./mexc/202612-transparency-report.md) · [history](./snapshot-history.md#all-public-reports)
 - **KuCoin (`Stage 0`)** — Latest `20261031` (Oct 2026): kucoin snapshot 20261031 remains Stage 0 in the ardmere public evaluation set. [Full report](./kucoin/20261031-transparency-report.md) · [history](./snapshot-history.md#all-public-reports)
 - **BingX (`Stage 0`)** — Latest `20261015` (Oct 2026): bingx snapshot 20261015 remains Stage 0 in the ardmere public evaluation set. [Full report](./bingx/20261015-transparency-report.md) · [history](./snapshot-history.md#all-public-reports)
 - **Poloniex (`Stage 0`)** — Latest `20261001` (Oct 2026): poloniex snapshot 20261001 remains Stage 0 in the ardmere public evaluation set. [Full report](./poloniex/20261001-transparency-report.md) · [history](./snapshot-history.md#all-public-reports)
@@ -46,7 +46,7 @@
 - **WOO X (`Stage 0`)** — Latest `20261115` (Nov 2026): WOO X snapshot 20261115 is Stage 0: public live dashboard + monthly merkle audit overview with permissionless full-tree download; user Merkle hash login-gated; assets largely on custody/CEX venues — Stage 1 ownership/on-chain path hard. [Full report](./woox/20261115-transparency-report.md) · [history](./snapshot-history.md#all-public-reports)
 - **Toobit (`Stage 0`)** — Latest `20261001` (Oct 2026): Toobit snapshot 20261001 is Stage 0: public BTC/ETH/USDT/USDC reserve ratios + period merkle root via latest-audit; user SMT proof JSON login-gated; no ownership proofs or global ZK. [Full report](./toobit/20261001-transparency-report.md)
 - **Phemex (`Stage 0`)** — Latest `20261101` (Nov 2026): Phemex snapshot 20261101 is Stage 0: permissionless porVersions balances → computed reserve ratios; monthly Merkle inclusion and cold-wallet addresses appear on the public PoR UI, but merkle root / wallet-addresses APIs are CloudFront-gated and user proofs stay login-gated. [Full report](./phemex/20261101-transparency-report.md)
-- **BTCC (`Stage 0`)** — Latest `20261115` (Nov 2026): BTCC snapshot 20261115 is Stage 0 hard-capped: permissionless reserveInfo exposes per-coin ratios and a truncated (~16 hex) merkle root only — no wallet amounts/addresses, no OSS verifier. [Full report](./btcc/20261115-transparency-report.md) · [history](./snapshot-history.md#all-public-reports)
+- **BTCC (`Stage 0`)** — Latest `20261215` (Dec 2026): BTCC snapshot 20261215 is Stage 0 hard-capped: permissionless reserveInfo exposes per-coin ratios and a truncated (~16 hex) merkle root only — no wallet amounts/addresses, no OSS verifier. [Full report](./btcc/20261215-transparency-report.md) · [history](./snapshot-history.md#all-public-reports)
 - **Kraken (`Stage 0`)** — Latest `20260930` (Sep 2026): Kraken snapshot 20260930 is Stage 0 attestation-model: quarterly accountant Merkle (LedgerLens / The Network Firm) plus CMS reserve ratios — no permissionless wallet ZIP or machine-verified attestation PDF. [Full report](./kraken/20260930-transparency-report.md) · [history](./snapshot-history.md#all-public-reports)
 - **CoinW (`Stage 0`)** — Latest `202609` (Sep 2026): CoinW snapshot 202609 is a weak Stage 0 (announcement / import summary): self-reported total USDT reserve ratio only; Cloudflare WAF blocks stable datacenter fetches of the PoR dashboard; no public wallet list. [Full report](./coinw/202609-transparency-report.md)
 
