@@ -2,7 +2,7 @@
 
 > Methodology: [PoR Stage Framework](../por-transparency-framework.md)  
 > Policy standard: [Effective PoR Standard](../effective-por-standard.md)  
-> **All 64 public reports:** [Snapshot history](./snapshot-history.md)
+> **All 65 public reports:** [Snapshot history](./snapshot-history.md)
 
 ## Summary (latest snapshot per exchange)
 
@@ -21,7 +21,7 @@
 | Ourbit | `20261101` | `Stage 0` | `Gen 1 / E1` | `false` | `low` | `2026-10-31T16:00:00Z` | [OurbitOfficial/merkle_validate](https://github.com/OurbitOfficial/merkle_validate) | [report](./ourbit/20261101-transparency-report.md) |
 | CoinEx | `20260914` | `Stage 0` | `Gen 1 / E1` | `false` | `low` | `2026-09-14T07:00:00Z` | [coinexcom/proof-of-reserves](https://github.com/coinexcom/proof-of-reserves) | [report](./coinex/20260914-transparency-report.md) |
 | Bitunix | `20261103` | `Stage 0` | `Gen 1 / E1` | `false` | `low` | `2026-11-03T05:42:40Z` | [BitunixOfficial/proof-of-reserves](https://github.com/BitunixOfficial/proof-of-reserves) | [report](./bitunix/20261103-transparency-report.md) |
-| WOO X | `20261115` | `Stage 0` | `Gen 1 / E1` | `false` | `low` | `2026-11-15T00:00:00Z` | [woo-x/merkle-tree](https://github.com/woo-x/merkle-tree) | [report](./woox/20261115-transparency-report.md) |
+| WOO X | `20261230` | `Stage 0` | `Gen 1 / E1` | `false` | `low` | `2026-12-30T03:45:26Z` | [woo-x/merkle-tree](https://github.com/woo-x/merkle-tree) | [report](./woox/20261230-transparency-report.md) |
 | Toobit | `20261001` | `Stage 0` | `Gen 1 / E1` | `false` | `low` | `2026-10-01T00:00:00Z` | [toobit-docs/por-verifier](https://github.com/toobit-docs/por-verifier) | [report](./toobit/20261001-transparency-report.md) |
 | Phemex | `20261101` | `Stage 0` | `Gen 1 / E1` | `false` | `low` | `2026-11-01T00:00:00Z` | — | [report](./phemex/20261101-transparency-report.md) |
 | BTCC | `20261215` | `Stage 0` | `Gen 1 / E1` | `false` | `low` | `2026-12-15T00:00:00Z` | — | [report](./btcc/20261215-transparency-report.md) |
@@ -43,7 +43,7 @@
 - **Ourbit (`Stage 0`)** — Latest `20261101` (Oct 2026): Ourbit snapshot 20261101 is Stage 0: public stock_info ratios + live multi-chain wallet table; no snapshot-bound walletZip/ownership; user Merkle login-gated; hash truncated to 128 bits. [Full report](./ourbit/20261101-transparency-report.md)
 - **CoinEx (`Stage 0`)** — Latest `20260914` (Sep 2026): CoinEx snapshot 20260914 is Stage 0: public reserve ratios + period merkle root + XLSX address list; user Merkle login-gated; no ownership proofs or global ZK. [Full report](./coinex/20260914-transparency-report.md)
 - **Bitunix (`Stage 0`)** — Latest `20261103` (Nov 2026): Bitunix snapshot 20261103 is Stage 0: public BTC/ETH/USDT reserve ratios + period merkle root; user merkle_tree_bitunix.json login-gated; no ownership proofs or global ZK. [Full report](./bitunix/20261103-transparency-report.md)
-- **WOO X (`Stage 0`)** — Latest `20261115` (Nov 2026): WOO X snapshot 20261115 is Stage 0: public live dashboard + monthly merkle audit overview with permissionless full-tree download; user Merkle hash login-gated; assets largely on custody/CEX venues — Stage 1 ownership/on-chain path hard. [Full report](./woox/20261115-transparency-report.md) · [history](./snapshot-history.md#all-public-reports)
+- **WOO X (`Stage 0`)** — Latest `20261230` (Dec 2026): WOO X snapshot 20261230 is Stage 0: public live dashboard + monthly merkle audit overview with permissionless full-tree download; user Merkle hash login-gated; assets largely on custody/CEX venues — Stage 1 ownership/on-chain path hard. [Full report](./woox/20261230-transparency-report.md) · [history](./snapshot-history.md#all-public-reports)
 - **Toobit (`Stage 0`)** — Latest `20261001` (Oct 2026): Toobit snapshot 20261001 is Stage 0: public BTC/ETH/USDT/USDC reserve ratios + period merkle root via latest-audit; user SMT proof JSON login-gated; no ownership proofs or global ZK. [Full report](./toobit/20261001-transparency-report.md)
 - **Phemex (`Stage 0`)** — Latest `20261101` (Nov 2026): Phemex snapshot 20261101 is Stage 0: permissionless porVersions balances → computed reserve ratios; monthly Merkle inclusion and cold-wallet addresses appear on the public PoR UI, but merkle root / wallet-addresses APIs are CloudFront-gated and user proofs stay login-gated. [Full report](./phemex/20261101-transparency-report.md)
 - **BTCC (`Stage 0`)** — Latest `20261215` (Dec 2026): BTCC snapshot 20261215 is Stage 0 hard-capped: permissionless reserveInfo exposes per-coin ratios and a truncated (~16 hex) merkle root only — no wallet amounts/addresses, no OSS verifier. [Full report](./btcc/20261215-transparency-report.md) · [history](./snapshot-history.md#all-public-reports)
