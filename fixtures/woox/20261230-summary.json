@@ -1,0 +1,164 @@
+{
+  "fetchedAt": "2026-12-31T07:35:36.471224648Z",
+  "source": "https://api.woox.io/asset/porl/v2/snapshot_overview?auditId=92647160-789d-4a63-8e3c-f3ece3b3b5e3",
+  "sourceUrls": [
+    "https://api.woox.io/asset/porl/v2/audits",
+    "https://api.woox.io/asset/porl/v2/snapshot_overview",
+    "https://api.woox.io/asset/porl/assets",
+    "https://api.woox.io/asset/porl/liabilities",
+    "https://woox.io/proof-of-reserves",
+    "https://oss.woonetwork.org/merkle/92647160-789d-4a63-8e3c-f3ece3b3b5e3",
+    "https://github.com/woo-x/merkle-tree"
+  ],
+  "audit": {
+    "audit_date": "2026-12-30T03:45:26.668Z",
+    "audit_date_ms": 1798602326668,
+    "audit_id": "92647160-789d-4a63-8e3c-f3ece3b3b5e3",
+    "merkle_tree": "https://oss.woonetwork.org/merkle/92647160-789d-4a63-8e3c-f3ece3b3b5e3",
+    "merkle_tree_bytes": 213912093,
+    "merkle_tree_etag": "dcd68cf7f20773c9af93f476effd21a0",
+    "merkle_tree_md5_b64": "3NaM9/IHc8mvk/R27/0hoA=="
+  },
+  "overview": {
+    "assetTokenCount": 229,
+    "liabilityTokenCount": 110,
+    "reserveRatioPercent": 125.8,
+    "topAssets": [
+      {
+        "quantity": 52144041.46294661,
+        "token": "USDT",
+        "usdt_notional": 52144041.46294661
+      },
+      {
+        "quantity": 200000000,
+        "token": "RMLT",
+        "usdt_notional": 25530000
+      },
+      {
+        "quantity": 1000000,
+        "token": "AMG",
+        "usdt_notional": 7197500
+      },
+      {
+        "quantity": 10000000,
+        "token": "CBLT",
+        "usdt_notional": 2831000
+      },
+      {
+        "quantity": 1000000,
+        "token": "BBT",
+        "usdt_notional": 2799400
+      },
+      {
+        "quantity": 39.34429037,
+        "token": "BTC",
+        "usdt_notional": 1892460.366797
+      },
+      {
+        "quantity": 4726620.908914,
+        "token": "TRX",
+        "usdt_notional": 1352758.904131187
+      },
+      {
+        "quantity": 856.88992915,
+        "token": "ETH",
+        "usdt_notional": 1323072.326204766
+      },
+      {
+        "quantity": 129997113.63882156,
+        "token": "WOO",
+        "usdt_notional": 1195973.4454771583
+      },
+      {
+        "quantity": 150732.5835143,
+        "token": "NEAR",
+        "usdt_notional": 338997.5803236607
+      }
+    ],
+    "topLiabilities": [
+      {
+        "quantity": 26806705.50674297,
+        "token": "USDT",
+        "usdt_notional": 26806705.50674297
+      },
+      {
+        "quantity": 199991214.6822,
+        "token": "RMLT",
+        "usdt_notional": 25528878.55418283
+      },
+      {
+        "quantity": 999734.0878,
+        "token": "AMG",
+        "usdt_notional": 7195586.0969405
+      },
+      {
+        "quantity": 67.87704958,
+        "token": "BTC",
+        "usdt_notional": 3264886.084798
+      },
+      {
+        "quantity": 11072435.0055339,
+        "token": "TRX",
+        "usdt_notional": 3168930.8985838024
+      },
+      {
+        "quantity": 9999467.3365,
+        "token": "CBLT",
+        "usdt_notional": 2830849.20296315
+      },
+      {
+        "quantity": 999875.6522,
+        "token": "BBT",
+        "usdt_notional": 2799051.90076868
+      },
+      {
+        "quantity": 172279563.49183092,
+        "token": "WOO",
+        "usdt_notional": 1584971.9841248447
+      },
+      {
+        "quantity": 1167108.33144655,
+        "token": "USDC",
+        "usdt_notional": 1168158.7289448518
+      },
+      {
+        "quantity": 746.35867087,
+        "token": "ETH",
+        "usdt_notional": 1152407.642170115
+      }
+    ],
+    "totalAssetsUSDT": 98372095.73296878,
+    "totalLiabilitiesUSDT": 78212598.30179095
+  },
+  "live": {
+    "assetsUpdatedTime": 1798679834500,
+    "excludeWooToken": false,
+    "liabilitiesUpdatedTime": 1798701300000,
+    "reserveRatioPercent": 123.2,
+    "totalAssetsUSDT": 106607230.8792514,
+    "totalLiabilitiesUSDT": 86519410.41665506,
+    "venues": [
+      {
+        "name": "WOO X cold storage",
+        "type": "Custodian",
+        "usdt_notional": 56265936.193
+      },
+      {
+        "name": "Fireblocks",
+        "type": "Custodian",
+        "usdt_notional": 48712166.81692173
+      },
+      {
+        "name": "Gate.io",
+        "type": "Exchange",
+        "usdt_notional": 487679.51202167146
+      },
+      {
+        "name": "WOO Stake",
+        "type": "OnchainStaking",
+        "usdt_notional": 1141448.357308
+      }
+    ]
+  },
+  "notes": "Reserve ratio = sum(overview.asset.usdt_notional)/sum(overview.liabilities.usdt_notional)*100 (same formula as woox.io PoR UI). Full Merkle tree is permissionlessly downloadable (~200MB protobuf); user Merkle hash is login-gated. Official validator: woo-x/merkle-tree. Live dashboard fields are ~15-min rolling and not the audit merkle period."
+}

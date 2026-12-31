@@ -1,6 +1,6 @@
 {
   "schema": "ardmere/custody-risk-scores@1",
-  "generatedAt": "2026-11-14T03:18:10Z",
+  "generatedAt": "2026-12-31T07:35:45Z",
   "scoringMode": "file-only (--no-anchor)",
   "decisionTable": "skills/por-custody-risk/references/decision-table.md",
   "scores": [
@@ -183,6 +183,24 @@
       "conclusive": true,
       "assessmentPath": "docs/reports/btcc/20261015-assessment.json",
       "assessmentSha256": "873bc55ba2b22ff2818826d40a6ce3d4edf0f97802789140cb68908c471cc284"
+    },
+    {
+      "exchange": "btcc",
+      "snapshot": "20261115",
+      "riskScore": 100,
+      "riskLevel": "critical",
+      "conclusive": true,
+      "assessmentPath": "docs/reports/btcc/20261115-assessment.json",
+      "assessmentSha256": "4474f3dde2c344ed53992714a9e9c3a35ba2c56f51664c431a0419513bbd59d4"
+    },
+    {
+      "exchange": "btcc",
+      "snapshot": "20261215",
+      "riskScore": 100,
+      "riskLevel": "critical",
+      "conclusive": true,
+      "assessmentPath": "docs/reports/btcc/20261215-assessment.json",
+      "assessmentSha256": "5d3799df1af05aa9dc155738b68e7c07b7b40bfab659c13b1fca653fa8f735a9"
     },
     {
       "exchange": "bybit",
@@ -410,6 +428,24 @@
       "assessmentSha256": "8557bc25ef5dbe4dacc203dcc4fdaf14f8816675e1c46221e564c8232a155f1f"
     },
     {
+      "exchange": "mexc",
+      "snapshot": "202611",
+      "riskScore": 100,
+      "riskLevel": "critical",
+      "conclusive": true,
+      "assessmentPath": "docs/reports/mexc/202611-assessment.json",
+      "assessmentSha256": "a530101f073dd373ff1299262f781cb87c5a925c4b232c48ade21bd0aab852bf"
+    },
+    {
+      "exchange": "mexc",
+      "snapshot": "202612",
+      "riskScore": 100,
+      "riskLevel": "critical",
+      "conclusive": true,
+      "assessmentPath": "docs/reports/mexc/202612-assessment.json",
+      "assessmentSha256": "89f263aae6b010a295332fb32d2b26a17344377886d2be8da73f522f357e0558"
+    },
+    {
       "exchange": "okx",
       "snapshot": "500375535",
       "riskScore": 15,
@@ -534,6 +570,24 @@
       "conclusive": true,
       "assessmentPath": "docs/reports/woox/20261015-assessment.json",
       "assessmentSha256": "c8fcf4fb5871ce64764c160b5f7e1ec3934adf15f1b615af1f7ff5b5ac5cf8b9"
+    },
+    {
+      "exchange": "woox",
+      "snapshot": "20261115",
+      "riskScore": 100,
+      "riskLevel": "critical",
+      "conclusive": true,
+      "assessmentPath": "docs/reports/woox/20261115-assessment.json",
+      "assessmentSha256": "c1c77d1eb578f3ca9372c50a9f97eadddccaf4afba2ec3d3f723e7aca41d6298"
+    },
+    {
+      "exchange": "woox",
+      "snapshot": "20261230",
+      "riskScore": 100,
+      "riskLevel": "critical",
+      "conclusive": true,
+      "assessmentPath": "docs/reports/woox/20261230-assessment.json",
+      "assessmentSha256": "574077cf5155bcf48a718c6a9049fe07f55250e85f4f817b30012928f3c37462"
     }
   ]
 }
